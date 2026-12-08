@@ -1,0 +1,9 @@
+# Binary
+runic
+*.o
+
+# Generated images
+*.ppm
+
+# Editor
+.vscode/
